@@ -1,0 +1,25 @@
+{
+  "name": "@talocode/stylelane",
+  "version": "0.1.0",
+  "description": "Repo constitution / engineering taste packs for AI coding agents — constraints that stick",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": { "stylelane": "./dist/cli.js" },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test tests/**/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "keywords": ["style", "constitution", "agents", "codra", "skills", "talocode"],
+  "repository": { "type": "git", "url": "git+https://github.com/talocode/stylelane.git" },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "publishConfig": { "access": "public" },
+  "engines": { "node": ">=18" }
+}
